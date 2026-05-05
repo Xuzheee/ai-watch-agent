@@ -34,3 +34,21 @@ pytest
 python -m ai_watch_agent.app "帮我追踪 Claude 和 Gemini" --thread-id demo
 python -m ai_watch_agent.app "生成完整报告" --thread-id demo
 ```
+
+## Run Web UI
+
+Start the Python API:
+
+```powershell
+python -m ai_watch_agent.server --host 127.0.0.1 --port 8765
+```
+
+Start the frontend in another PowerShell window:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Open `http://127.0.0.1:5173`.
