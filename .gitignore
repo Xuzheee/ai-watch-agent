@@ -9,3 +9,4 @@ node_modules/
 dist/
 frontend/dist/
 _figma_make_source/
+api*.log
