@@ -8,3 +8,4 @@ pytest-cache-files-*
 node_modules/
 dist/
 frontend/dist/
+_figma_make_source/
